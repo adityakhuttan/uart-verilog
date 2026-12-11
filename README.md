@@ -62,14 +62,14 @@ Loopback of two 8E1 frames (0xA5 then 0x3C) at 115200 baud. The bit boundaries o
 show START, D0 to D7 (LSB first), parity and STOP. `rx_valid` pulses once per frame at
 the middle of the stop bit, with `parity_err` and `frame_err` both low.
 
-![UART loopback waveform](docs/uart_waveform.png)
+![UART loopback waveform](uart_waveform.png)
 
 ### Vivado simulation (8N1 loopback)
 `tx`, `tx_busy`, `rx_data` and `rx_valid` from the `tb_uart` testbench. The first frames are
 the directed patterns 0x00, 0xFF and 0xAA: `rx_valid` pulses once per frame and `rx_data`
 updates to the transmitted value.
 
-![Vivado waveform](docs/vivado_waveform.png)
+![Vivado waveform](vivado_waveform.png)
 
 ## Parameters
 Set on `uart_top`, for example 115200 baud, 8N1 at 100 MHz:
